@@ -1,0 +1,18 @@
+{
+  "feature_cols": [
+    "mean",
+    "std",
+    "rms",
+    "median",
+    "max",
+    "min",
+    "ptp",
+    "zcr",
+    "power",
+    "mean_freq",
+    "dom_freq",
+    "spectral_entropy"
+  ],
+  "thr_val_best": 0.175,
+  "notes": "CNN on 12 statistical features (MinMax, residual block, SpatialDropout1D, L2). Threshold chosen on validation to maximize F1."
+}
